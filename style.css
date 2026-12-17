@@ -1,0 +1,13 @@
+
+h1{
+  font-size:32px;
+  font-weight: bold;
+  border-style:inherit;
+  border-width: 3px;
+  border-radius: 5px;
+  border-color: aqua;
+  background-color: rgb(42, 165, 165);
+  text-align:center;
+}
+
+
